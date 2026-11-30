@@ -53,7 +53,7 @@
     "jsdom": "^31.0.1",
     "typescript": "^5.7.2",
     "vitest": "^5.1.0",
-    "vue": "^3.5.0"
+    "vue": "^3.5.46"
   },
   "publishConfig": {
     "access": "public"
