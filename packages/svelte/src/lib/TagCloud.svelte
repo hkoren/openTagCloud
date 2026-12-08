@@ -116,9 +116,10 @@
       onclick={onTagClick
         ? (e: MouseEvent) => onTagClick(p.item, e)
         : undefined}
-      >{#each p.parts as part}{#if part.nowrap}<span class="otc-nb"
-            >{part.text}</span
-          >{:else}{part.text}{/if}{/each}</svelte:element
     >
+      {#each p.parts as part}{#if part.nowrap}<span class="otc-nb">
+            {part.text}
+          </span>{:else}{part.text}{/if}{/each}
+    </svelte:element>
   {/each}
 </div>
