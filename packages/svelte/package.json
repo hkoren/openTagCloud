@@ -81,8 +81,8 @@
     "@testing-library/svelte": "^5.2.4",
     "jsdom": "^31.0.1",
     "publint": "^0.3.25",
-    "svelte": "^5.16.0",
-    "svelte-check": "^4.1.1",
+    "svelte": "^5.60.0",
+    "svelte-check": "^4.7.9",
     "typescript": "^5.7.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
