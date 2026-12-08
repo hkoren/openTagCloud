@@ -70,6 +70,14 @@ updates:
       # babel-preset-solid peers on @babel/core ^7.
       - dependency-name: '@babel/core'
         update-types: [version-update:semver-major]
+      # @sveltejs/package 3 peers on typescript ^6, which hoists TS 6 and
+      # breaks the Angular 20 build (see the typescript rule above).
+      - dependency-name: '@sveltejs/package'
+        update-types: [version-update:semver-major]
+      # Solid 2 removed on/onMount and changed createEffect: supporting it is
+      # an adapter rewrite (and a peer-range decision), not a dependency bump.
+      - dependency-name: solid-js
+        update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
     directory: /
