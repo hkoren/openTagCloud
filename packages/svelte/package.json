@@ -77,7 +77,7 @@
   },
   "devDependencies": {
     "@sveltejs/package": "^2.3.7",
-    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@testing-library/svelte": "^5.2.4",
     "jsdom": "^31.0.1",
     "publint": "^0.3.25",
