@@ -20,10 +20,10 @@
     "lint": "prettier --check ."
   },
   "devDependencies": {
-    "@playwright/test": "^1.50.0",
+    "@playwright/test": "^1.66.0",
     "esbuild": "^0.28.0",
-    "jsdom": "^31.0.1",
-    "prettier": "^3.4.2",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-svelte": "^4.1.1"
   },
   "overrides": {
